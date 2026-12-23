@@ -19,9 +19,10 @@ it. Tools marked **today** can be used now. The others say what is missing.
 3. **A group's rating is what the group decided.** Adding up its members' or
    admins' ratings doesn't give the group's opinion. Until the group decides, it
    has none.
-4. **A group should be able to prove its process.** Others check who could take part, the
-   rule, each signed ballot, the count and who disagreed, without taking
-   anyone's word for it.
+4. **A group should be able to prove its process.** With an open record, others
+   check who could take part, the rule, each signed ballot, the count and who
+   disagreed, without taking anyone's word for it. **How open to be is the
+   group's choice.** The less it shows, the less others can check.
 5. **An association of groups works the same way.** It decides too, and builds
    on decisions its groups can each prove.
 
