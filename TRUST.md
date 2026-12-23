@@ -23,7 +23,10 @@ it. Tools marked **today** can be used now. The others say what is missing.
    check who could take part, the rule, each signed ballot, the count and who
    disagreed, without taking anyone's word for it. **How open to be is the
    group's choice.** The less it shows, the less others can check.
-5. **An association of groups works the same way.** It decides too, and builds
+5. **A group may delegate a decision.** The delegation is a capability, with
+   limits the group sets. A group can also keep a decision, or some of its
+   options, for its members.
+6. **An association of groups works the same way.** It decides too, and builds
    on decisions its groups can each prove.
 
 ```text
@@ -69,8 +72,9 @@ steps, a runnable example and links for each stage.
 - **The trust levels in rhogov and quantum-os are not the group's opinion.**
   They are worked out from the admins' ratings and used to weigh votes. In
   both, the first rating turns that weighting on for the whole group.
-  [quantum-os#484](https://github.com/rhovision-org/quantum-os/issues/484)
-  plans to change this in quantum-os.
+  [quantum-os#484](https://github.com/rhovision-org/quantum-os/issues/484) and
+  [rhogov#158](https://github.com/rhovision-org/rhogov/issues/158) plan to
+  change this.
 - **A proof shows the process, not that the group was right.** It can't show that
   every key is a different person, or that nobody was pressured. You still
   choose how far to trust the group.
