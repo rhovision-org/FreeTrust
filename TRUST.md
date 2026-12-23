@@ -10,19 +10,25 @@ it. Tools marked **today** can be used now. The others say what is missing.
 
 ## How it works
 
-Trust starts when **one person or bot rates another**, from 0 (no trust) to 5.
-Your own ratings are your personal trust. Personal trust grows into group
-trust, and group trust into the trust of an association of groups.
+1. **Anyone can rate anything, freely.** A person or a bot can rate a person, a
+   bot, a group, a file or a claim, from 0 (no trust) to 5. It is always that
+   rater's own opinion.
+2. **Your view starts from you.** It uses your ratings, and those of people you
+   trust. You can pass on at most one level less than you have, so trust fades
+   with distance and two strangers can't lift each other up.
+3. **A group's rating is what the group decided.** Adding up its members' or
+   admins' ratings doesn't give the group's opinion. Until the group decides, it
+   has none.
+4. **A group should be able to prove its process.** Others check who could take part, the
+   rule, each signed ballot, the count and who disagreed, without taking
+   anyone's word for it.
+5. **An association of groups works the same way.** It decides too, and builds
+   on decisions its groups can each prove.
 
 ```text
- you rate someone  ─▶  personal trust  ─▶  group trust  ─▶  association trust
-  a person or a bot     starts from you     starts from       starts from the
-                                            its members       members of its groups
+ you rate anything ─▶ your own view ─▶ a group decides ─▶ an association decides
+  person or bot        starts from you   and proves how     and proves how
 ```
-
-The ratings stay the same at every size. Only the starting point grows. One
-rule reads them: **you can pass on at most one level less than you have.** So
-trust fades with distance, and two strangers can't lift each other up.
 
 ## The process
 
@@ -30,13 +36,14 @@ trust fades with distance, and two strangers can't lift each other up.
 | --- | --- | --- | --- |
 | 1. Be yourself | Make an identity that you own, and prove only what you choose | [BYOID demo](https://rhovision-org.github.io/BYOID/) and its [rules](https://github.com/rhovision-org/BYOID/blob/main/docs/factors.md) | Proof of concept, today |
 | 2. Know who it is | Check that an address belongs to the person you mean | [BYOID proof cards](https://github.com/rhovision-org/BYOID/blob/main/docs/rev-proofs.md) | Today |
-| 3. See the idea | Choose whom to trust among made-up people, then see it as a group and an association | [Visual RhoBuilder](https://github.com/rhovision-org/visual-rhobuilder/pull/11) | In review |
-| 4. Rate a person | Say how much you trust someone, or change your mind | [rhogov](https://github.com/rhovision-org/rhogov/blob/main/docs/user-guide.md#6-trust) on a network, or `/gov trust` in a [quantum-os room](https://github.com/rhovision-org/quantum-os/blob/main/Governance.md) | Today, inside a group |
+| 3. See the idea | Choose whom to trust among made-up people, then see it from someone else's side | [Visual RhoBuilder](https://github.com/rhovision-org/visual-rhobuilder/pull/11) | In review |
+| 4. Rate | Say how much you trust someone, or change your mind | [rhogov](https://github.com/rhovision-org/rhogov/blob/main/docs/user-guide.md#6-trust) on a network, or `/gov trust` in a [quantum-os room](https://github.com/rhovision-org/quantum-os/blob/main/Governance.md) | Today, only for members of the same group. Rating anything from your own room is [planned](https://github.com/rhovision-org/quantum-os/issues/484) |
 | 5. Rate with a bot | Let a bot run a check and sign what it found. It counts only as far as someone trusts the bot | [`trust_bot.sh`](https://github.com/rhovision-org/rholo/blob/dev/examples/trust_bot.sh) | Today, for developers |
 | 6. See trust from you | Read everyone's ratings with yourself as the starting point | [rholo trust network](https://github.com/rhovision-org/rholo/blob/dev/docs/src/qucalc/trust-network.md) | Today, for developers. Not in rhogov or quantum-os yet |
-| 7. Trust as a group | Form a group, weigh its votes by trust, or hand your vote to someone you trust | [rhogov app](https://rhovision-org.github.io/rhogov/) and [user guide](https://github.com/rhovision-org/rhogov/blob/main/docs/user-guide.md), or a [quantum-os room](https://rhovision-org.github.io/quantum-os/) | Today |
-| 8. Put it right | Dispute trust that someone hasn't earned | [Censure in rhogov](https://github.com/rhovision-org/rhogov/blob/main/docs/user-guide.md#7-censure) | Today, inside a group |
-| 9. Join groups together | Decide across several groups, each with its own trust | [rhogov councils](https://github.com/rhovision-org/rhogov/blob/main/docs/user-guide.md#9-councils-decisions-across-stakeholder-groups) | Today. One trust view across groups is for developers, as in step 6 |
+| 7. Decide as a group | Form a group and vote on what it thinks. Hand your vote to someone you trust if you like | [rhogov app](https://rhovision-org.github.io/rhogov/) and [user guide](https://github.com/rhovision-org/rhogov/blob/main/docs/user-guide.md), or a [quantum-os room](https://rhovision-org.github.io/quantum-os/) | Today |
+| 8. Prove how it was decided | Let anyone check the ballots, the weights and the count | [rhogov votes](https://github.com/rhovision-org/rhogov/blob/main/docs/user-guide.md#4-voting) | Partly, today: ballots are public and the count can be checked. A check of the whole process is [planned](https://github.com/rhovision-org/quantum-os/issues/484) |
+| 9. Put it right | Dispute trust that someone hasn't earned | [Censure in rhogov](https://github.com/rhovision-org/rhogov/blob/main/docs/user-guide.md#7-censure) | Today, inside a group |
+| 10. Join groups together | Decide across several groups | [rhogov councils](https://github.com/rhovision-org/rhogov/blob/main/docs/user-guide.md#9-councils-decisions-across-stakeholder-groups) | Today |
 
 **New here?** Do step 1, then join or start a group in the rhogov app.
 **Building something?** Start with the rholo trust network page. It has build
@@ -58,11 +65,14 @@ steps, a runnable example and links for each stage.
 
 - **Ratings on a network are public**, and the chain keeps old ones. Don't rate
   anyone there if you would not say it openly.
-- **In rhogov and quantum-os, a group's trust starts from its admins today.**
-  A rating from
-  someone nobody has rated carries no weight there. Whether to change that in
-  quantum-os is being decided in
-  [quantum-os#482](https://github.com/rhovision-org/quantum-os/issues/482).
+- **The trust levels in rhogov and quantum-os are not the group's opinion.**
+  They are worked out from the admins' ratings and used to weigh votes. In
+  both, the first rating turns that weighting on for the whole group.
+  [quantum-os#484](https://github.com/rhovision-org/quantum-os/issues/484)
+  plans to change this in quantum-os.
+- **A proof shows the process, not that the group was right.** It can't show that
+  every key is a different person, or that nobody was pressured. You still
+  choose how far to trust the group.
 - **There are two different scores.** BYOID's 0 to 4 is evidence that an
   identity is real. A trust rating of 0 to 5 is one person's or bot's opinion.
 - **Trust is not permission or proof.** It doesn't give anyone access, and a
