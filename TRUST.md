@@ -34,13 +34,30 @@ it. Tools marked **today** can be used now. The others say what is missing.
   person or bot        starts from you   and proves how     and proves how
 ```
 
+A person, a bot, a group or organization, and a federation of them are all the
+same here. Each one rates, is rated, and has its own view.
+
+## See the trust flow run
+
+[![The trust flow in Visual RhoBuilder: a person, a group, an organization and a federation each send a rating to one trust part. Seen as the person, trust passes from the group to the organization to the federation.](docs/trust-flow.png)](https://rhovision-org.github.io/visual-rhobuilder/?design=trust)
+
+Here the person rated only the group. The group trusts the organization, and
+the organization trusts the federation, so the person's view reaches all three.
+
+[**Try it in Visual RhoBuilder**](https://rhovision-org.github.io/visual-rhobuilder/?design=trust):
+press **Play**, answer for each one, then change **See it as**. The same trust
+part can be added to any app you design there, such as
+[a group or organization vote](https://rhovision-org.github.io/visual-rhobuilder/?design=voting),
+where ratings help you read the result and never change the count. The contract
+runs in your browser, not on a network.
+
 ## The process
 
 | Step | What you do | Tool | Status |
 | --- | --- | --- | --- |
 | 1. Be yourself | Make an identity that you own, and prove only what you choose | [BYOID demo](https://rhovision-org.github.io/BYOID/) and its [rules](https://github.com/rhovision-org/BYOID/blob/main/docs/factors.md) | Proof of concept, today |
 | 2. Know who it is | Check that an address belongs to the person you mean | [BYOID proof cards](https://github.com/rhovision-org/BYOID/blob/main/docs/rev-proofs.md) | Today |
-| 3. See the idea | Choose whom to trust among made-up people, then see it from someone else's side | [Visual RhoBuilder](https://github.com/rhovision-org/visual-rhobuilder/pull/11) | In review |
+| 3. See the idea | Let a person, a group, an organization and a federation rate each other, then see it from each side | [Visual RhoBuilder](https://rhovision-org.github.io/visual-rhobuilder/?design=trust) | Today, as a try-out in your browser |
 | 4. Rate | Say how much you trust someone, or change your mind | [rhogov](https://github.com/rhovision-org/rhogov/blob/main/docs/user-guide.md#6-trust) on a network, or `/gov trust` in a [quantum-os room](https://github.com/rhovision-org/quantum-os/blob/main/Governance.md) | Today, only for members of the same group. Rating anything from your own room is [planned](https://github.com/rhovision-org/quantum-os/issues/484) |
 | 5. Rate with a bot | Let a bot run a check and sign what it found. It counts only as far as someone trusts the bot | [`trust_bot.sh`](https://github.com/rhovision-org/rholo/blob/dev/examples/trust_bot.sh) | Today, for developers |
 | 6. See trust from you | Read everyone's ratings with yourself as the starting point | [rholo trust network](https://github.com/rhovision-org/rholo/blob/dev/docs/src/qucalc/trust-network.md) | Today, for developers. Not in rhogov or quantum-os yet |
