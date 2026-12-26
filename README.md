@@ -3,6 +3,9 @@
 **Freedom to trust: identity you own, proven only as far as you choose, and
 trusted through people you know.**
 
+**[Take control of what you trust!](TRUST.md)** See how trust grows, step by
+step, and the tool for each step.
+
 FreeTrust is the umbrella vision behind several rhovision-org projects. It
 started around 2016 as voluntary web-of-trust identity on the Rholo Rholang blockchain
 platform, with blockchain provenance, integration with the national identity
@@ -12,6 +15,8 @@ project that now builds it.
 
 This repo holds no code. It holds:
 
+- [TRUST.md](TRUST.md): the trust process, from one rating to an association
+  of groups, with a link to the tool for each step.
 - [CAPABILITIES.md](CAPABILITIES.md): each FreeTrust capability, the modern
   approach, the repo that owns it, and the issues that track it.
 - [COOPERATIVE.md](COOPERATIVE.md): a proposed platform cooperative that
